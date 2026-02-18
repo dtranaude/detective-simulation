@@ -1,0 +1,57 @@
+{
+  "version": "3.110.36211.0",
+  "course_id": "6KqS6HZoc7f",
+  "title": "Tips for Cleaning and Aggregating Data",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Intro Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6O8SUsldfgd",
+      "title": "Introduction",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6MbnomPYS7Y",
+      "title": "Case #1",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "5wy6CLCPO2s",
+      "title": "Case #2",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "5ZOZoASRpfp",
+      "title": "Case #3",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "5cL1m8cFz1l",
+      "title": "Case #4",
+      "scene_index": "1.5"
+    },
+    {
+      "id": "64V5TiDGcJO",
+      "title": "Case #5",
+      "scene_index": "1.6"
+    },
+    {
+      "id": "6Lb2FHwAvRc",
+      "title": "FUNDING SECURED!",
+      "scene_index": "1.7"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 740,
+    "height": 494
+  },
+  "stage": {
+    "width": 720,
+    "height": 400
+  }
+}
